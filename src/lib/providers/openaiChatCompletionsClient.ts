@@ -484,7 +484,7 @@ export const buildBody = (
   if (tools) {
     body.tools = tools;
   }
-  if (toolChoice !== undefined) {
+  if (toolChoice !== undefined && tools && tools.length > 0) {
     body.tool_choice = toolChoice;
   }
   if (responseFormat) {
